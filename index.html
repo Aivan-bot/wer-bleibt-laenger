@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Wer bleibt länger?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Spieler 1 (oben - Blau) -->
+        <div class="player-zone player1" id="zone1">
+            <div class="zone-content">
+                <div class="player-label">SPIELER 1</div>
+                <div class="counter" id="counter1">0.0s</div>
+                <div class="hold-text">Drücken! 🤜</div>
+            </div>
+        </div>
+
+        <!-- Spieler 2 (unten - Rot) -->
+        <div class="player-zone player2" id="zone2">
+            <div class="zone-content">
+                <div class="hold-text">Drücken! 🤜</div>
+                <div class="counter" id="counter2">0.0s</div>
+                <div class="player-label">SPIELER 2</div>
+            </div>
+            <!-- Geteilte Leiste -->
+            <div class="divider">
+                <div class="divider-line"></div>
+                <div class="divider-icon">VS</div>
+            </div>
+        </div>
+
+        <!-- Spiel-UI -->
+        <div class="game-ui">
+            <div class="score-panel">
+                <div class="score-item p1-score">
+                    <span>P1</span>
+                    <span id="score1">0</span>
+                </div>
+                <div class="score-divider">|</div>
+                <div class="score-item p2-score">
+                    <span>P2</span>
+                    <span id="score2">0</span>
+                </div>
+            </div>
+            
+            <div class="round-info" id="roundInfo">Spiel 1</div>
+            
+            <button class="btn btn-start" id="btnStart">
+                <span class="btn-icon">▶️</span>
+                <span>Los!</span>
+            </button>
+            
+            <div class="winner-display" id="winnerDisplay" style="display:none;">
+                <div class="winner-icon" id="winnerIcon">🏆</div>
+                <div class="winner-text" id="winnerText">Spieler 1 gewinnt!</div>
+                <button class="btn btn-next" id="btnNext">
+                    <span class="btn-icon">🔄</span>
+                    <span>Nächste Runde</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
